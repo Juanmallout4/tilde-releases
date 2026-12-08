@@ -1,0 +1,10 @@
+{
+    "avisos":  [
+                   {
+                       "id":  "20261208-162755",
+                       "texto":  "Prueba del tablón: ñ, á y «comillas». No le llega a nadie.",
+                       "caduca":  "2026-12-09",
+                       "antes_de":  "0.0.1"
+                   }
+               ]
+}
